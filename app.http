@@ -1,9 +1,9 @@
-post http://localhost:3000/register
+post https://jobbapplogin.onrender.com
 Content-Type:application/json
 
 {
-  "username": "adam_richard",
-  "name": "Adam Richard",
+  "username": "pavan_jada",
+  "name": "pavanjada26",
   "password": "richard_567",
   "gender": "male",
   "location": "Detroit"
